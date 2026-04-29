@@ -1,0 +1,176 @@
+:root {
+  font-family: "Segoe UI", "PingFang SC", sans-serif;
+  color: #14213d;
+  background:
+    radial-gradient(circle at top right, rgba(87, 177, 255, 0.16), transparent 24%),
+    linear-gradient(180deg, #f7fafc 0%, #eef4f7 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.admin-shell {
+  width: min(1240px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 0 48px;
+}
+
+.topbar,
+.section-head,
+.list-item,
+.student-row,
+.quick-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.topbar,
+.section-head,
+.list-item,
+.student-row {
+  justify-content: space-between;
+  align-items: center;
+}
+
+.summary-grid,
+.layout {
+  display: grid;
+  gap: 20px;
+}
+
+.summary-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 24px 0;
+}
+
+.layout {
+  grid-template-columns: 1.1fr 0.9fr;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(21, 101, 192, 0.08);
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 18px 40px rgba(40, 68, 108, 0.08);
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #3d7eff;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+.status-chip {
+  padding: 12px 16px;
+  border-radius: 999px;
+  background: #e6f1ff;
+  color: #1f5fd6;
+  align-self: center;
+}
+
+.card span {
+  color: #64748b;
+}
+
+.card strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 1.6rem;
+}
+
+.form-card {
+  display: grid;
+  gap: 18px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+label {
+  display: grid;
+  gap: 8px;
+  font-size: 0.95rem;
+}
+
+input,
+select,
+button {
+  font: inherit;
+}
+
+input,
+select {
+  border: 1px solid #d7e2f0;
+  border-radius: 14px;
+  padding: 12px 14px;
+  background: #fbfdff;
+}
+
+button {
+  border: none;
+  border-radius: 14px;
+  padding: 12px 16px;
+  cursor: pointer;
+}
+
+button.primary,
+.quick-actions button {
+  background: linear-gradient(135deg, #2677ff, #37b1f8);
+  color: white;
+}
+
+.list,
+.student-table {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.list-item,
+.student-row {
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: #f8fbff;
+}
+
+.list-item strong,
+.student-row strong {
+  margin-top: 0;
+  font-size: 1rem;
+}
+
+.quick-actions {
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+@media (max-width: 960px) {
+  .summary-grid,
+  .layout,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    flex-direction: column;
+    align-items: start;
+  }
+}

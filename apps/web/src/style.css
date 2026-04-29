@@ -1,0 +1,230 @@
+:root {
+  font-family: "Trebuchet MS", "PingFang SC", sans-serif;
+  color: #1d2433;
+  background:
+    radial-gradient(circle at top left, rgba(255, 211, 126, 0.65), transparent 28%),
+    radial-gradient(circle at right, rgba(126, 218, 255, 0.5), transparent 22%),
+    linear-gradient(180deg, #fff6df 0%, #fffdf7 100%);
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 14px;
+  font: inherit;
+  background: linear-gradient(135deg, #ff9f5b, #ff6b4a);
+  color: white;
+  cursor: pointer;
+}
+
+.screen {
+  width: min(1160px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 0 48px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.hero-copy h1 {
+  margin: 8px 0 16px;
+  font-size: clamp(2.2rem, 5vw, 4.2rem);
+  line-height: 1;
+}
+
+.subtitle,
+.panel p {
+  color: #4e5b73;
+}
+
+.eyebrow,
+.section-kicker {
+  margin: 0;
+  font-size: 0.85rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #ff7f50;
+}
+
+.pet-card,
+.panel {
+  background: rgba(255, 255, 255, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: 28px;
+  box-shadow: 0 20px 45px rgba(204, 150, 57, 0.12);
+  backdrop-filter: blur(8px);
+}
+
+.pet-card {
+  padding: 28px;
+  text-align: center;
+}
+
+.pet-blob {
+  width: 160px;
+  height: 160px;
+  margin: 0 auto 18px;
+  border-radius: 40% 60% 55% 45%;
+  background: linear-gradient(135deg, #ffbc58, #ff7f50);
+  display: grid;
+  place-items: center;
+  animation: floaty 3.4s ease-in-out infinite;
+}
+
+.face {
+  font-size: 2.8rem;
+  color: white;
+}
+
+.stats-grid,
+.content-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.stats-grid {
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: 20px;
+}
+
+.stats-grid div,
+.reward-item,
+.task-item {
+  background: rgba(255, 248, 230, 0.8);
+  border-radius: 18px;
+  padding: 14px;
+}
+
+.stats-grid span,
+.task-item p,
+.reward-item p {
+  display: block;
+  font-size: 0.92rem;
+  color: #667085;
+  margin: 0;
+}
+
+.stats-grid strong {
+  font-size: 1.6rem;
+}
+
+.panel {
+  padding: 24px;
+  margin-top: 24px;
+}
+
+.progress-panel {
+  display: grid;
+  gap: 16px;
+}
+
+.meter {
+  height: 16px;
+  background: #ffe7cb;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.meter-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ff8a5b, #ffca6b);
+}
+
+.content-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 12px;
+}
+
+.panel-head h3 {
+  margin: 6px 0 0;
+}
+
+.tag {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #eef6ff;
+  color: #2d6cdf;
+  font-size: 0.85rem;
+}
+
+.tag.warm {
+  background: #fff1e6;
+  color: #ff7f50;
+}
+
+.task-list,
+.reward-list {
+  display: grid;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.task-item,
+.reward-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.reward-actions {
+  display: grid;
+  gap: 10px;
+  justify-items: end;
+}
+
+.task-item.done {
+  background: rgba(220, 247, 233, 0.95);
+}
+
+.task-item.pending {
+  background: rgba(255, 244, 224, 0.95);
+}
+
+.error {
+  color: #a93322;
+}
+
+.notice {
+  color: #b45309;
+  font-weight: 700;
+}
+
+@keyframes floaty {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(3deg);
+  }
+}
+
+@media (max-width: 900px) {
+  .hero,
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "mypet-reward-campus",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "server"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace @mypet/web",
+    "dev:admin": "npm run dev --workspace @mypet/admin",
+    "dev:server": "npm run dev --workspace @mypet/server",
+    "dev": "concurrently \"npm:dev:web\" \"npm:dev:admin\" \"npm:dev:server\"",
+    "build": "npm run build --workspace @mypet/web && npm run build --workspace @mypet/admin && npm run build --workspace @mypet/server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
